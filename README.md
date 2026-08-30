@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Resource Booking System
 
 Spring Boot 3 + Java 17 REST API implementing JWT authentication, RBAC, resource CRUD, reservations, filtering, pagination, sorting, validation, MySQL, Swagger/OpenAPI, seed users, and DevTools.
@@ -76,3 +77,7 @@ After starting the app:
 - Seed ADMIN and USER accounts
 - Basic test structure
 - Spring Boot DevTools dependency
+=======
+# backend-developer-as-final-73301-ehsanahmad
+Final Project Assignment - This repository contains the complete final project code and documentation.
+>>>>>>> 615834f21eb857923bd06fa56e9f2f0b5894548d
